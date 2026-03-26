@@ -1,0 +1,21 @@
+@use 'variables';
+
+:host {
+  display: flex;
+}
+
+.annotation-edit {
+  display: grid;
+  gap: 20px;
+  background-color: variables.$card-background-color;
+  padding: 20px;
+  border-left: 10px solid;
+  position: sticky;
+  top: 0;
+  max-width: 50%;
+}
+
+.buttons {
+  display: flex;
+  gap: 20px;
+}

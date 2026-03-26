@@ -1,0 +1,27 @@
+@use '../../../../../styles/variables';
+
+:host {
+  display: grid;
+  gap: 10px;
+  background-color: variables.$card-background-color;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+h3 {
+  & :hover {
+    color: variables.$text-color--primary-hover;
+  }
+}
+
+h5 {
+  a:hover {
+    text-decoration: underline;
+  }
+}
+
+.title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}

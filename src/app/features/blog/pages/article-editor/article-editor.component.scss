@@ -1,0 +1,12 @@
+@use 'variables';
+
+article {
+  background-color: variables.$card-background-color;
+  padding: 20px;
+  border-radius: 10px;
+
+  & form {
+    display: grid;
+    gap: 10px;
+  }
+}

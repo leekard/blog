@@ -1,0 +1,19 @@
+@if (articleForm) {
+  <article>
+    <form [formGroup]="articleForm" (ngSubmit)="submitForm()">
+      <h4>Заголовок статьи</h4>
+      <app-input formControlName="title" placeholder="Назовите вашу статью"></app-input>
+      <h4>Содержимое</h4>
+      <app-textarea
+        formControlName="text"
+        rows="50"
+        placeholder="Придумайте текст статьи"
+      ></app-textarea>
+      <div class="buttons">
+        <app-button shape="square" severity="primary" [disabled]="!articleForm.dirty">Сохранить</app-button>
+      </div>
+    </form>
+  </article>
+} @else {
+  <app-loader></app-loader>
+}

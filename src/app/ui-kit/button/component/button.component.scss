@@ -1,0 +1,48 @@
+@use 'variables';
+
+.btn {
+  border: none;
+  cursor: pointer;
+  height: 40px;
+  padding: 10px 25px;
+
+  &--primary:not(&--disabled) {
+    background-color: variables.$button-color--primary;
+    color: variables.$text-color--dark;
+
+    &:hover {
+      background-color: variables.$button-color--primary-hover;
+    }
+
+    &:active {
+      background-color: variables.$button-color--primary-active;
+    }
+  }
+
+  &--secondary:not(&--disabled) {
+    background-color: variables.$button-color--secondary;
+    color: variables.$text-color--primary;
+
+    &:hover {
+      background-color: variables.$button-color--secondary-hover;
+    }
+
+    &:active {
+      background-color: variables.$button-color--secondary-active;
+    }
+  }
+
+  &--square {
+    border-radius: 10px;
+  }
+
+  &--round {
+    border-radius: 50px;
+  }
+
+  &--disabled {
+    background-color: variables.$button-color--disabled;
+    color: variables.$text-color--dark;
+    cursor: default;
+  }
+}

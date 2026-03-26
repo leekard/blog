@@ -1,0 +1,12 @@
+@if (annotation) {
+  <div class="annotation-edit">
+    <h4>Добавить аннотацию</h4>
+    <app-textarea rows="3" [(ngModel)]="text"></app-textarea>
+    <input type="color" [(ngModel)]="color" />
+    <div class="buttons">
+      <app-button severity="primary" (click)="addAnnotation()" [disabled]="!text">Добавить</app-button>
+      <app-button severity="secondary" (click)="unselectAnnotation()">Закрыть</app-button>
+    </div>
+  </div>
+}
+

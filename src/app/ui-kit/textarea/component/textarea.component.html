@@ -1,0 +1,9 @@
+<div class="textarea">
+  <textarea
+    [value]="value"
+    [rows]="rows()"
+    [placeholder]="placeholder()"
+    (input)="onInput($event)"
+    (blur)="onTouched()"
+  ></textarea>
+</div>

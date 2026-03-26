@@ -1,0 +1,28 @@
+@if (article()) {
+  <div class="title">
+    <h5>{{ article().date | date: 'dd.MM.yyyy' }}</h5>
+    @if (edit()) {
+      <h5>
+        <a [routerLink]="['/edit', article().id]">редактировать</a>
+      </h5>
+    }
+  </div>
+  <h3>
+    <a [routerLink]="['/article', article().id]">{{ article().title }}</a>
+  </h3>
+  <div class="text-container" (mouseup)="onMouseUp()">
+    @for (segment of segments; track segment) {
+      @if (!segment.annotation) {
+        <span>{{ segment.text }}</span>
+      }
+      @if (segment.annotation) {
+        <app-annotation [annotation]="segment.annotation" [articleId]="article().id">{{
+          segment.text
+        }}</app-annotation>
+      }
+    }
+  </div>
+  @if (edit()) {
+    <app-button severity="secondary" (click)="deleteArticle()">Удалить</app-button>
+  }
+}

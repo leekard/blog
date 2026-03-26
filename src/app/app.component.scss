@@ -1,0 +1,16 @@
+:host {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+}
+
+.actions {
+  display: flex;
+  justify-content: end;
+}
+
+.actions,
+.articles,
+.annotations {
+  padding: 20px 10px;
+}

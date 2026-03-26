@@ -1,0 +1,5 @@
+@if (article$ | async; as article) {
+  <app-article [article]="article" [edit]="true"></app-article>
+} @else {
+  <app-loader></app-loader>
+}

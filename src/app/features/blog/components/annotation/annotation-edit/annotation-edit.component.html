@@ -1,0 +1,9 @@
+@if (annotation) {
+  <div class="annotation-edit" [style.border-color]="annotation.color">
+    <h4>{{ annotation.text }}</h4>
+    <div class="buttons">
+      <app-button severity="primary" (click)="removeAnnotation()">Удалить</app-button>
+      <app-button severity="secondary" (click)="unselectAnnotation()">Закрыть</app-button>
+    </div>
+  </div>
+}

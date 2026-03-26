@@ -1,0 +1,12 @@
+<div class="actions">
+  <app-sidebar [isMain]="(isMain$ | async)!"></app-sidebar>
+</div>
+<div class="articles">
+  <router-outlet />
+</div>
+<div class="annotations">
+  @if (!(isMain$ | async)) {
+    <app-annotation-create></app-annotation-create>
+    <app-annotation-edit></app-annotation-edit>
+  }
+</div>

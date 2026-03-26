@@ -1,0 +1,10 @@
+@if (articles$ | async) {
+  @for (article of articles$ | async; track article.id) {
+    <app-article [article]="article"></app-article>
+  }
+  @if ((articles$ | async)?.length === 0) {
+    <h4 class="empty-state">Статей пока нет, напишите первую</h4>
+  }
+} @else {
+  <app-loader></app-loader>
+}

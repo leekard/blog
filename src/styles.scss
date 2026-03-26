@@ -1,0 +1,24 @@
+@use 'styles/reset';
+@use 'styles/fonts';
+@use 'styles/variables';
+
+body {
+  background-color: variables.$background-color;
+  color: variables.$text-color--primary;
+  font-family: 'GoogleSans', sans-serif;
+  line-height: 1.5;
+}
+
+h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+h4 {
+  font-weight: 600;
+}
+
+h5 {
+  font-size: .8rem;
+  color: variables.$text-color--light;
+}

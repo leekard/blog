@@ -1,0 +1,5 @@
+@if (isMain()) {
+  <app-button shape="round" severity="primary" (click)="createArticle()">Написать статью</app-button>
+}  @else {
+  <app-button shape="round" severity="primary" (click)="routeBack()">Назад</app-button>
+}
